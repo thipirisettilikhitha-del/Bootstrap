@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- NAVBAR -->
+ <nav class="navbar navbar-expand-lg navbar-dark ff-nav sticky-top">
+   <div class="container">
+     <a class="navbar-brand fw-bold" href="#home">Watch Shop</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-item"><a class="nav-link" href="signup.html">Sign Up</a></li>        
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+ <!--Cart-section-->
+<section id="cart" class="cart-section container py-4">
+  <h1 class="fw-bold text-center">Shopping cart</h1>
+  <p class="count-text fs-5 text-center">You have <span id="count">2</span> items in your store</p>
+
+  <div class="row g-3 justify-content-center align-items-start">
+
+    
+    <div class="col-12 col-lg-8">
+      <div class="card items-card border-0 p-3">
+        <div class="d-flex justify-content-between border-bottom border-primary pb-3">
+          <h2 class="fw-bold mb-0">Your Items</h2>
+          <span><span id="product-count">2</span> products</span>
+        </div>
+
+        <div class="item d-flex align-items-center gap-3 py-3 border-bottom">
+          <img src="Assets/Images/apple.jpg" alt="Apple" class="product-img bg-white rounded-4">
+          <div class="flex-grow-1">
+            <h4 class="fw-bold">Apple</h4>
+            <p class="details mb-2">color: Cream</p>
+            <p class="text-danger fw-bold mb-2">₹45,086</p>
+            <button class="minus qty-btn btn rounded-circle p-0">-</button>
+            <span class="qty mx-3 fw-bold">1</span>
+            <button class="plus qty-btn btn rounded-circle p-0">+</button>
+          </div>
+          <button class="remove btn btn-link text-decoration-none">Remove</button>
+        </div>
+
+        <div class="item d-flex align-items-center gap-3 py-3">
+          <img src="Assets/Images/samsung.jpg" alt="Samsung Galaxy" class="product-img bg-white rounded-4">
+          <div class="flex-grow-1">
+            <h4 class="fw-bold">Samsung Galaxy</h4>
+            <p class="details mb-2">color: Pink Gold</p>
+            <p class="text-danger fw-bold mb-2">₹67,615</p>
+            <button class="minus qty-btn btn rounded-circle p-0">-</button>
+            <span class="qty mx-3 fw-bold">1</span>
+            <button class="plus qty-btn btn rounded-circle p-0">+</button>
+          </div>
+          <button class="remove btn btn-link text-decoration-none">Remove</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-lg-4">
+      <div class="card summary-card border-0 p-3">
+        <h3 class="fw-bold mb-4">Order Summary</h3>
+        <div class="label d-flex justify-content-between mb-3"><span>Subtotal</span><span id="subtotal">₹1,12,086</span></div>
+        <div class="label d-flex justify-content-between mb-3"><span>Shipping</span><span id="shipping">₹100</span></div>
+        <div class="label d-flex justify-content-between mb-3"><span>Discount</span><span id="discount">₹25,000</span></div>
+        <input type="text" id="coupon" class="form-control mb-2" placeholder="Enter Your Coupon Code">
+        <button id="apply" class="btn btn-apply mb-2">Apply</button>
+        <p id="message" class="small"></p>
+        <div class="label d-flex justify-content-between mb-3"><span>Total</span><span id="total">₹87,186</span></div>
+        <button class="btn btn-checkout w-100 py-3 fw-bold">Proceed to checkout</button>
+        <a href="index.html" class="d-block text-center text-decoration-none mt-3">&lt;--- continue shopping</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-light pt-5 pb-3">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3">Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#" class="link-light text-decoration-none">About</a></li>
+                    <li class="mb-2"><a href="#" class="link-light text-decoration-none">Home</a></li>
+                    <li class="mb-2"><a href="#" class="link-light text-decoration-none">Form</a></li>
+                    <li class="mb-2"><a href="#" class="link-light text-decoration-none">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3">Our Collections</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#" class="link-light text-decoration-none">Men's Watches</a></li>
+                    <li class="mb-2"><a href="#" class="link-light text-decoration-none">Women's Watches</a></li>
+                    <li class="mb-2"><a href="#" class="link-light text-decoration-none">Smart Watches</a></li>
+                    <li class="mb-2"><a href="#" class="link-light text-decoration-none">Kids Watches</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3">Contact Information</h5>
+                <p class="mb-2">Email: <a href="mailto:shoppingstore@gmail.com" class="link-light">Watchshop@gmail.com</a></p>
+                <p class="mb-2">Mobile: <a href="tel:9867592310" class="link-light">9867592310</a></p>
+                <p class="mb-2">Address: Tirupati, India</p>
+            </div>
+
+        </div>
+
+        <hr class="border-secondary">
+
+        <div class="text-center">
+            <p class="mb-2">&copy; 2026 Watch Shop. All Rights Reserved.</p>
+            <div class="d-flex justify-content-center gap-3 fs-4">
+                <a href="#" class="link-light" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="link-light" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="link-light" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="link-light" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
